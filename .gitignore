@@ -1,0 +1,14 @@
+# Archivos del sistema de ficheros
+.fuse_hidden*
+
+# PDFs descargados (pueden ser grandes)
+papers/*.pdf
+
+# Archivos temporales
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Borrador local (no versionado)
+output/*.pdf

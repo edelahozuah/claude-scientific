@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "academic-mcp": {
+      "command": "python",
+      "args": ["-m", "academic_mcp"],
+      "env": {
+        "ACADEMIC_MCP_DOWNLOAD_PATH": "./papers",
+        "ACADEMIC_MCP_ENABLED_SOURCES": "arxiv,semantic_scholar,crossref,core,pubmed,google_scholar",
+        "SEMANTIC_SCHOLAR_API_KEY": "",
+        "IEEE_API_KEY": "",
+        "SCOPUS_API_KEY": "",
+        "SPRINGER_API_KEY": "",
+        "SCIENCEDIRECT_API_KEY": "",
+        "CORE_API_KEY": ""
+      }
+    }
+  }
+}

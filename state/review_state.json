@@ -1,0 +1,24 @@
+{
+  "project": "[TÍTULO DEL PROYECTO]",
+  "created": "YYYY-MM-DD",
+  "last_updated": "YYYY-MM-DD",
+  "rq_coverage": {
+    "RQ1": { "target": 8, "found": 0, "extracted": 0, "status": "pending" },
+    "RQ2": { "target": 6, "found": 0, "extracted": 0, "status": "pending" },
+    "RQ3": { "target": 6, "found": 0, "extracted": 0, "status": "pending" }
+  },
+  "search_rounds": [],
+  "total_papers": {
+    "base": 0,
+    "discovered": 0,
+    "total": 0
+  },
+  "drafts": {
+    "intro": "pending",
+    "rq1": "pending",
+    "rq2": "pending",
+    "rq3": "pending",
+    "synthesis": "pending"
+  },
+  "final_output": "pending"
+}

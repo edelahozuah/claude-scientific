@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__academic-mcp__paper_search",
+      "mcp__academic-mcp__paper_read",
+      "mcp__academic-mcp__paper_download",
+      "WebSearch(semanticscholar.org)",
+      "WebSearch(arxiv.org)",
+      "WebSearch(scholar.google.com)",
+      "WebFetch(semanticscholar.org)",
+      "WebFetch(arxiv.org)",
+      "WebFetch(dl.acm.org)",
+      "WebFetch(ieeexplore.ieee.org)",
+      "WebFetch(link.springer.com)",
+      "WebFetch(sciencedirect.com)",
+      "WebFetch(wiley.com)",
+      "WebFetch(doi.org)",
+      "Bash(head:*)",
+      "Bash(python3:*)",
+      "Bash(tail:*)"
+    ]
+  }
+}
